@@ -1,0 +1,11 @@
+15:48:42.539 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/alenkletsel/Library/Caches/JetBrains/IdeaIC2025.2/temp-testng-customsuite.xml
+
+15:48:46.278 [main] INFO  com.webShop.tests.TestBase -- Start testdeleteItemFromCart[]
+15:48:46.289 [main] INFO  com.webShop.pages.BasePage -- Test statrt in Chrome browser
+15:48:47.031 [main] INFO  com.webShop.pages.BasePage -- Test statrt in Chrome browser
+15:48:51.468 [main] INFO  com.webShop.pages.BasePage -- Test statrt in Chrome browser
+15:48:51.469 [main] INFO  com.webShop.pages.BasePage -- Test statrt in Chrome browser
+15:48:51.532 [main] INFO  com.webShop.tests.TestBase -- PASSEDdeleteItemFromCart
+15:48:51.532 [main] INFO  com.webShop.tests.TestBase -- Stop test
+15:48:51.532 [main] INFO  com.webShop.tests.TestBase -- ********************************************************

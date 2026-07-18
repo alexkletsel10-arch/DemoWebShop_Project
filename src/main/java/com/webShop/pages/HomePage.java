@@ -112,7 +112,6 @@ public class HomePage extends BasePage {
         return new BooksPage(driver);
 
     }
-
     @FindBy(css = "[href='/jewelry']")
     WebElement jewelryLink;
 
@@ -130,7 +129,6 @@ public class HomePage extends BasePage {
        wait.until(ExpectedConditions.elementToBeClickable(electronicsLink)).click();
         return new ElectronicsPage(driver);
     }
-
     @FindBy(css = "[href='/gift-cards']")
     WebElement giftCard;
 
@@ -138,7 +136,6 @@ public class HomePage extends BasePage {
         wait.until(ExpectedConditions.elementToBeClickable(giftCard)).click();
 
         return new GiftCardPage(driver);
-
     }
 
     @FindBy(css = "[href='/search']")
@@ -154,7 +151,6 @@ public class HomePage extends BasePage {
         return new EditAddressPage(driver);
 
     }
-
     public BooksPage clickOnBooksLinkAtTopMenu() {
         click(booksLink);
 

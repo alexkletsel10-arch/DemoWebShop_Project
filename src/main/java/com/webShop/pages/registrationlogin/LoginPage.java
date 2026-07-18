@@ -84,7 +84,6 @@ public class LoginPage extends BasePage {
         return this;
     }
     public HomePage login(String email, String password) {
-
         fillInLoginFields(email, password);
         clickOnLoginButton();
         return new HomePage(driver);

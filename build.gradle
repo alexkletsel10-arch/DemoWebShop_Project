@@ -51,6 +51,10 @@ task qa1(type:Test) {
                         useTestNG() {
                             suites 'src/test/resources/SearchProductTest.xml'
                         }
+                        task qa7(type: Test) {
+                            useTestNG()
+                            suites 'src/test/resources/deletItemTest.xml'
+                        }
 
                         test {
                             useTestNG()

@@ -1,0 +1,7 @@
+<suite name="Delete" verbose="1">
+    <test name="Delete">
+        <classes>
+            <class name="com.webShop.tests.DeleteFromShoppingCart"/>
+        </classes>
+    </test>
+</suite>

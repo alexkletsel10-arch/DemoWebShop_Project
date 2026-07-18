@@ -82,7 +82,6 @@ public class BasePage {
         elem.sendKeys(Keys.ENTER);
 
     }
-
     public boolean isItemAdded(String text) {
         List<WebElement> items = driver.findElements(By.cssSelector("H2"));
         for (WebElement element : items) {
