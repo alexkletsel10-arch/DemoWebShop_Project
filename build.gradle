@@ -35,34 +35,39 @@ task qa1(type:Test) {
         useTestNG() {
             suites 'src/test/resources/loginRegistrationNegativeTests.xml'
         }
+    }
         task qa3(type: Test) {
             useTestNG() {
                 suites 'src/test/resources/purchaseCamera.xml'
             }
+        }
             task qa4(type: Test) {
                 useTestNG() {
                     suites 'src/test/resources/addItemApparel.xml'
                 }
+            }
                 task qa5(type: Test) {
                     useTestNG() {
                         suites 'src/test/resources/applyGiftCardTest.xml'
                     }
+                }
                     task qa6(type: Test) {
                         useTestNG() {
                             suites 'src/test/resources/SearchProductTest.xml'
                         }
-                        task qa7(type: Test) {
-                            useTestNG()
-                            suites 'src/test/resources/deletItemTest.xml'
-                        }
-
-                        test {
-                            useTestNG()
-                        }
-
                     }
-                }
-            }
-        }
-    }
-}
+                        task qa7(type: Test) {
+                            useTestNG() {
+                                suites 'src/test/resources/deletItemTest.xml'
+                            }
+                        }
+
+                            test {
+                                useTestNG()
+                            }
+
+                        }
+
+
+
+
