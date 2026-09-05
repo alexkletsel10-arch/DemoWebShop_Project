@@ -13,7 +13,6 @@ public class RegistrationTest extends TestBase {
         HomePage homePage = new HomePage(driver);
         if (!homePage.isLoginLinkPresent()) {
             homePage.clickOnLogOutLinkIfPresent();
-
         }
     }
 

@@ -1,0 +1,25 @@
+<suite name="Smoky" verbose="1">
+    <test name="Smoky1">
+        <classes>
+
+            <class name="com.webShop.tests.LoginTest">
+                <methods>
+                    <exclude name=".*Negative.*"/>
+                </methods>
+            </class>
+
+            <class name="com.webShop.tests.ShoppingCartTest">
+                <methods>
+                    <exclude name=".*Negative.*"/>
+                </methods>
+            </class>
+
+            <class name="com.webShop.tests.ApplyGiftCardTests">
+                <methods>
+                    <exclude name=".*Negative.*"/>
+                </methods>
+            </class>
+
+        </classes>
+    </test>
+</suite>
