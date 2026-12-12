@@ -1,6 +1,8 @@
 package data;
 
+import utils.ConfigReader;
+
 public class TestData {
-    public static final String EMAIL = "dominnee@gm.com";
-    public static final String PASSWORD = "Hatsby@2";
+    public static final String EMAIL = ConfigReader.get("user.email");
+    public static final String PASSWORD = ConfigReader.get("user.password");
 }

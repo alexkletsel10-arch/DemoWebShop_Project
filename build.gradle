@@ -15,6 +15,17 @@ dependencies {
     implementation 'ch.qos.logback:logback-classic:1.5.18'
 
 }
+// Environment config: src/test/resources/config/{dev,staging,prod}.properties
+// Usage: ./gradlew test -Penv=staging -Pbrowser=firefox   (default env: dev)
+tasks.withType(Test).configureEach {
+    systemProperty 'env', project.findProperty('env') ?: 'dev'
+    ['browser', 'headless', 'base.url'].each { key ->
+        if (project.hasProperty(key)) {
+            systemProperty key, project.property(key)
+        }
+    }
+}
+
 task qa1(type:Test) {
     useTestNG() {
         def suite1 = project.hasProperty("suite1")

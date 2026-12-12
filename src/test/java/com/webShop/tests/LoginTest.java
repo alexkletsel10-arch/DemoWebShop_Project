@@ -2,7 +2,6 @@ package com.webShop.tests;
 
 import com.webShop.pages.HomePage;
 import com.webShop.pages.registrationlogin.LoginPage;
-import org.openqa.selenium.support.FindBy;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 import utils.DataProviders;

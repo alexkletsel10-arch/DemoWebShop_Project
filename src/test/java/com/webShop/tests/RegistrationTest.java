@@ -15,7 +15,6 @@ public class RegistrationTest extends TestBase {
             homePage.clickOnLogOutLinkIfPresent();
         }
     }
-
     @Test(dataProvider = "DemoWebCsv", dataProviderClass = DataProviders.class)
     public void fillInRegistrationFormPositiveTest(String fName, String lName, String userEmail, String userPassword, String cPassword) {
         new HomePage(driver)
@@ -69,7 +68,6 @@ public class RegistrationTest extends TestBase {
                 .selectRegisterButton()
                 .verifyEmptyPasswordFieldErrorMessage();
     }
-
 
 
     @Test(dataProvider = "DemoWebCsv",dataProviderClass = DataProviders.class)
